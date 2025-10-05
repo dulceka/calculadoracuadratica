@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Ecuación Cuadrática</title>
+    <link rel="stylesheet" href="style.css"> 
+    <script src="reto.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="formula-section">
+            <p>Fórmula general para x = (-b ± √(b² - 4ac)) / (2a).</p>
+            <div class="formula">
+               x = (-b ± √(b² - 4ac)) / (2a).
+            </div>
+        </div>
+
+        <div class="calculator">
+            <h2>Calculadora de Ecuación Cuadrática</h2>
+            <p>Ingrese los valores de a,b y c</p>
+
+            <div class="input-group">
+                <label for="a">Valor de a:</label>
+                <input type="number" id="a" value="1" step="any" required>
+            </div>
+
+            <div class="input-group">
+                <label for="b">Valor de b:</label>
+                <input type="number" id="b" value="-5" step="any" required>
+            </div>
+
+            <div class="input-group">
+                <label for="c">Valor de c:</label>
+                <input type="number" id="c" value="6" step="any" required>
+            </div>
+
+            <button onclick="calcularRaices()">Calcular Raíces y Graficar (Función de cálculo principal)</button>
+
+            <p id="resultado" class="result-text">...</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script> 
+</body>
+</html>

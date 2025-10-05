@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios de JavaScript (Horizontal)</title>
+    <style>
+        body {
+            font-family:'Times New Roman';
+            margin: 40px;
+            background-color: #f4f4f4;
+            color: #333;
+            
+        }
+
+       
+        .contenedor-ejercicios {
+            display: flex; 
+            gap: 20px; 
+            flex-wrap: wrap; 
+            justify-content: space-between; 
+        }
+
+        .ejercicio {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            flex: 1; 
+            min-width: 280px; 
+        }
+
+        h2 {
+            color: #c150e3;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+            font-family: 'Times New Roman';
+        }
+        
+        button {
+            padding: 10px 15px;
+            background-color: #28a5a7;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+            width: 100%; 
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-shadow: 2px 2px 5px aqua ;"> Entradas y salidad en JavaScript <br>
+    Ejercicios prácticos</h1>
+    <p>Haz clic en cada botón.</p>
+
+    <div class="contenedor-ejercicios">
+        
+        <div class="ejercicio">
+            <h2>1. Saludo y Edad</h2>
+            <p>El programa te pedirá tu nombre y edad, y luego te saludará.</p>
+            <button onclick="ejercicio1Saludo()">Ejecutar Saludo</button>
+        </div>
+
+        <div class="ejercicio">
+            <h2>2. Cálculo del Área de un Rectángulo</h2>
+            <p>El programa te pedirá la base y la altura para calcular el área.</p>
+            <button onclick="ejercicio2AreaRectangulo()">Calcular Área</button>
+        </div>
+
+        <div class="ejercicio">
+            <h2>3. Tema de Interés Educativo</h2>
+            <p>El programa pedirá un tema y mostrará un mensaje de agradecimiento personalizado.</p>
+            <button onclick="ejercicio3TemaInteres()">Elegir Tema</button>
+        </div>
+
+    </div>
+    
+    <script>
+        
+        function ejercicio1Saludo() {
+            const nombre = prompt("Por favor, ingrese su nombre:");
+            const edad = prompt("Ahora, ingrese su edad:");
+            if (nombre && edad) {
+                alert("Hola " + nombre + ", usted tiene " + edad + " años.");
+            } else {
+                alert("Operación cancelada o faltó ingresar algún dato.");
+            }
+        }
+
+        
+        function ejercicio2AreaRectangulo() {
+            const baseStr = prompt("Ingrese la base del rectángulo:");
+            const base = parseFloat(baseStr);
+            const alturaStr = prompt("Ingrese la altura del rectángulo:");
+            const altura = parseFloat(alturaStr);
+
+            if (!isNaN(base) && !isNaN(altura) && baseStr !== null && alturaStr !== null) {
+                const area = base * altura;
+                alert("La base es: " + base + " y la altura es: " + altura + ".\nEl área del rectángulo es: " + area);
+            } else {
+                alert("Entrada inválida. Asegúrese de ingresar valores numéricos.");
+            }
+        }
+
+        
+        function ejercicio3TemaInteres() {
+            const tema = prompt("¡Bienvenido/a! Ingrese un tema de interés (ejemplo: 'tecnología', 'historia' o 'arte'):");
+
+            if (tema) {
+                alert("Usted eligió el tema: " + tema + ".\nPróximamente tendrá información sobre este tema en su bandeja.");
+            } else {
+                alert("Operación cancelada. ¡Esperamos verte pronto!");
+            }
+        }
+    </script>
+
+</body>
+</html>
